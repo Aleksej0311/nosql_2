@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment and secrets
+.env
+kaggle.json
+
+# Data and embeddings
+data/
+embeddings/
+*.parquet
+*.npy
+*.zip
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
